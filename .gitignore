@@ -1,0 +1,31 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+*.egg-info/
+
+# Local MCP/client configuration can contain absolute paths or secrets.
+codex.local.toml
+claude_desktop_config.local.json
+
+# DAW/notation exports and generated working files.
+exports/
+renders/
+tmp/
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mp3
+*.ogg
+*.rpp-bak

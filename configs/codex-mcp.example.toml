@@ -1,0 +1,17 @@
+# Example only. Copy relevant blocks into your local Codex MCP configuration
+# and replace paths with absolute paths on your machine.
+
+[mcp_servers.musescore]
+command = "/ABSOLUTE/PATH/TO/mcp-musescore/.venv/bin/python"
+args = ["/ABSOLUTE/PATH/TO/mcp-musescore/server.py"]
+
+[mcp_servers.reaper]
+command = "/ABSOLUTE/PATH/TO/Reaper-MCP/.venv/bin/reaper-mcp"
+args = []
+env = { REAPER_MCP_PROFILE = "full", TMPDIR = "/var/folders/w8/3t5yxkks63s5ycg2pv8ykfq00000gn/T/" }
+
+# Alternative if Reaper-MCP is installed on PATH:
+#
+# [mcp_servers.reaper]
+# command = "reaper-mcp"
+# args = []
